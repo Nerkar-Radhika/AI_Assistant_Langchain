@@ -1,0 +1,34 @@
+streamlit 
+# Create web application using python
+# It converts your python scripts into a web Ui
+# Use for chat interface , button , text inputs 
+
+langchain 
+# langchain is a framework to built applications using LLM
+# Connects LLM with Data 
+# Manages Prompts
+# Creates Chains (Input -> Processing -> Output)
+
+langchain_community
+# Extra integration and tools provided by community
+# Database connectors
+# Documents Loaders
+# FAISS Vector Store / FAISS - Facebook AI Similarity Search
+
+langchain_core
+# Core based components of langchain
+# Base classes , Runnables, core prompt templates
+# Note - We are not using it directly but it is required by Langchain
+
+ollama
+#run LLMS locally on computer 
+# It connets ur app to locally installed models
+
+## Summary
+# Streamlit -> Creates UI 
+# Langchain -> Connects LLM + Data 
+# Langchain_Community -> Extra Documents (FAISS , loaders)
+# Langchain_Core -> Internal Backbone
+# Ollama -> Runs Local LLM
+
+# User -> Streamlit UI -> Langchain -> FAISS (Vector search) -> Ollama (LLMs) -> Response (Streamlit UI)
